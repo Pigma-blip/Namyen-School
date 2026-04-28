@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>ระบบตรวจสอบผลการเรียน โรงเรียนบ้านน้ำเย็น</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: "Sarabun", sans-serif;
+    background: linear-gradient(to bottom, #e3f2fd, #ffffff);
+}
+
+/* กล่องหลัก */
+.container {
+    max-width: 400px;
+    margin: 80px auto;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    padding: 30px;
+    text-align: center;
+}
+
+.logo {
+    width: 110px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #1565c0;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* จัด input ให้อยู่กลางและไม่ยาวเกิน */
+.input-box {
+    display: flex;
+    justify-content: center;
+}
+
+.input-box input {
+    width: 260px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* ปุ่ม */
+button {
+    width: 260px;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #1976d2;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0d47a1;
+}
+
+/* ปุ่มสำรอง */
+.secondary-btn {
+    background: #90caf9;
+    color: #0d47a1;
+}
+
+/* footer */
+.footer {
+    text-align: center;
+    font-size: 13px;
+    color: #777;
+    margin-top: 20px;
+}
+</style>
+
+<script>
+function checkForm() {
+    let id = document.getElementById("idcard").value;
+
+    if (!/^[0-9]{13}$/.test(id)) {
+        alert("กรุณากรอกเลขบัตรประชาชนให้ครบ 13 หลัก");
+        return false;
+    }
+    return true;
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <img src="https://cdn.phototourl.com/free/2026-04-28-d61ae185-71db-4875-8102-533721ce8105.jpg" class="logo">
+
+    <h1>ระบบตรวจสอบผลการเรียน</h1>
+    <h2>โรงเรียนบ้านน้ำเย็น<br>
+    สำนักงานเขตพื้นที่การศึกษาประถมศึกษาเลย เขต 3</h2>
+
+    <form action="https://a6702.obec.expert/services"
+          method="POST"
+          target="_blank"
+          onsubmit="return checkForm();">
+
+        <div class="input-box">
+            <input id="idcard" name="idcard" type="text"
+                   placeholder="เลขบัตรประชาชน 13 หลัก"
+                   maxlength="13" required>
+        </div>
+
+        <input name="schoolid" type="hidden" value="42010154">
+
+        <button type="submit">🔍 ตรวจสอบผลการเรียน</button>
+    </form>
+
+    <!-- ปุ่มสำรอง -->
+    <a href="https://a6702.obec.expert" target="_blank">
+        <button class="secondary-btn" type="button">
+            เข้าสู่ระบบโดยตรง
+        </button>
+    </a>
+
+</div>
+
+<div class="footer">
+    © โรงเรียนบ้านน้ำเย็น
+</div>
+
+</body>
+</html>
