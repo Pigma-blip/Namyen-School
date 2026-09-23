@@ -63,3 +63,5 @@ footer{margin-top:22px;padding-top:18px;border-top:1px solid #edf1f6;
  .school-logo{width:72px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.android-tip{display:inline-block;margin-top:5px;color:#52657e;font-size:12px}
