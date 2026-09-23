@@ -92,3 +92,42 @@ footer{margin-top:22px;padding-top:18px;border-top:1px solid #edf1f6;
   .android-guide{padding:18px}
   .guide-step img{max-width:390px;margin-left:auto;margin-right:auto}
 }
+
+
+/* V6 polished Android guide */
+.polished-guide{
+  padding:18px;
+  background:linear-gradient(180deg,#f8fbff 0%,#f3f8fe 100%);
+  border:1px solid #d7e6f6;
+  box-shadow:0 12px 30px rgba(32,77,125,.08)
+}
+.polished-guide .android-alert{
+  background:#fff8e9;border:1px solid #f1d79b;color:#5c4618;
+  padding:14px 16px
+}
+.polished-guide .guide-step{
+  max-width:460px;margin:18px auto 0;padding:16px;
+  border-radius:20px;border:1px solid #dce8f5;
+  box-shadow:0 7px 18px rgba(38,78,120,.07)
+}
+.polished-guide .step-no{
+  width:36px;height:36px;margin:0 auto 10px;
+  box-shadow:0 5px 12px rgba(23,105,210,.18)
+}
+.polished-guide .step-copy{text-align:center}
+.polished-guide .step-copy h2{font-size:17px;margin-bottom:5px}
+.polished-guide .step-copy p{font-size:13px;margin:0 auto 13px;max-width:390px}
+.polished-guide .guide-step img{
+  width:auto;max-width:100%;max-height:500px;margin:0 auto;
+  object-fit:contain;border-radius:16px;border:1px solid #dbe4ef;
+  box-shadow:0 8px 22px rgba(16,38,65,.12);background:#eef3f8
+}
+.polished-guide .close-guide{max-width:460px;margin:18px auto 0}
+@media(min-width:700px){
+  .polished-guide .guide-step img{max-width:330px;max-height:470px}
+}
+@media(max-width:480px){
+  .polished-guide{padding:12px}
+  .polished-guide .guide-step{padding:13px;border-radius:17px}
+  .polished-guide .guide-step img{max-height:440px}
+}
