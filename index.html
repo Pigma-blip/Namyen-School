@@ -1,40 +1,30 @@
 <!doctype html>
 <html lang="th">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#f4f9ff" />
-  <meta name="color-scheme" content="light" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#eef7ff">
+  <meta name="color-scheme" content="light">
   <title>ระบบตรวจสอบผลการเรียน | โรงเรียนบ้านน้ำเย็น</title>
-  <meta name="description" content="ระบบตรวจสอบผลการเรียนออนไลน์ โรงเรียนบ้านน้ำเย็น" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="ระบบตรวจสอบผลการเรียนออนไลน์ โรงเรียนบ้านน้ำเย็น">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main class="page-shell">
     <section class="grade-card" aria-labelledby="page-title">
       <header class="brand">
-        <div class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 64 64" role="img">
-            <path d="M12 23 32 12l20 11-20 11L12 23Z" fill="currentColor"/>
-            <path d="M19 30v11c0 5 6 10 13 10s13-5 13-10V30l-13 7-13-7Z" fill="currentColor" opacity=".78"/>
-            <path d="M51 25v17" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-            <circle cx="51" cy="45" r="3" fill="currentColor"/>
-          </svg>
-        </div>
-        <p class="eyebrow">โรงเรียนบ้านน้ำเย็น</p>
+        <img class="school-logo" src="school-logo.jpg" alt="ตราโรงเรียนบ้านน้ำเย็น" width="116" height="116">
+        <p class="school-name">โรงเรียนบ้านน้ำเย็น</p>
         <h1 id="page-title">ระบบตรวจสอบผลการเรียน</h1>
         <p class="subtitle">สำนักงานเขตพื้นที่การศึกษาประถมศึกษาเลย เขต 3</p>
       </header>
 
       <div class="divider" aria-hidden="true"></div>
 
-      <form id="gradeForm"
-            class="grade-form"
+      <form id="gradeForm" class="grade-form"
             action="https://a6702.obec.expert/services"
-            method="POST"
-            novalidate>
+            method="POST" novalidate>
         <label for="idcard">เลขประจำตัวประชาชนของนักเรียน</label>
-
         <div class="input-wrap">
           <span class="input-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24">
@@ -43,24 +33,14 @@
               <path d="M5.8 16c.7-1.8 3.7-1.8 4.4 0M13 10h5M13 14h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
             </svg>
           </span>
-          <input
-            id="idcard"
-            name="idcard"
-            type="text"
-            inputmode="numeric"
-            enterkeyhint="go"
-            autocomplete="off"
-            autocapitalize="off"
-            spellcheck="false"
-            maxlength="13"
-            pattern="[0-9]{13}"
-            placeholder="กรอกเลขบัตรประชาชน 13 หลัก"
-            aria-describedby="hint error"
-            required
-          />
+          <input id="idcard" name="idcard" type="text" inputmode="numeric"
+                 enterkeyhint="go" autocomplete="off" autocapitalize="off"
+                 spellcheck="false" maxlength="13" pattern="[0-9]{13}"
+                 placeholder="กรอกเลขบัตรประชาชน 13 หลัก"
+                 aria-describedby="hint error" required>
         </div>
 
-        <input name="schoolid" type="hidden" value="42010154" required />
+        <input name="schoolid" type="hidden" value="42010154" required>
 
         <p id="hint" class="hint">กรอกเฉพาะตัวเลข 13 หลัก โดยไม่ต้องใส่ขีด</p>
         <p id="error" class="error" role="alert" aria-live="polite"></p>
@@ -77,19 +57,14 @@
       </form>
 
       <aside class="privacy-note">
-        <span aria-hidden="true">🔒</span>
-        <p><strong>ข้อมูลของคุณจะไม่ถูกจัดเก็บไว้ในเว็บไซต์นี้</strong><br>
-        เมื่อกดตรวจสอบ ระบบจะส่งข้อมูลไปยังบริการ School MIS/OBEC เพื่อแสดงผลการเรียน</p>
+        <span class="lock" aria-hidden="true">🔒</span>
+        <p><strong>เว็บไซต์นี้ไม่จัดเก็บเลขประจำตัวประชาชนของนักเรียน</strong><br>
+        เมื่อกดตรวจสอบ ระบบจะส่งข้อมูลไปยังระบบ School MIS สพฐ. เพื่อแสดงผลการเรียน</p>
       </aside>
 
-      <footer>
-        <span>© โรงเรียนบ้านน้ำเย็น</span>
-        <span class="dot">•</span>
-        <span>ระบบตรวจสอบผลการเรียนออนไลน์</span>
-      </footer>
+      <footer>© โรงเรียนบ้านน้ำเย็น · ระบบตรวจสอบผลการเรียนออนไลน์</footer>
     </section>
   </main>
-
   <script src="app.js"></script>
 </body>
 </html>
