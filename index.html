@@ -56,11 +56,65 @@
         </button>
       </form>
 
+
+      <section class="android-help" aria-labelledby="android-help-title">
+        <button class="help-toggle" id="helpToggle" type="button"
+                aria-expanded="false" aria-controls="androidGuide">
+          <span>📱 วิธีเปิดสำหรับ Android</span>
+          <span class="chevron" aria-hidden="true">⌄</span>
+        </button>
+
+        <div class="android-guide" id="androidGuide" hidden>
+          <div class="android-alert">
+            <strong>สำหรับผู้ใช้ Android</strong>
+            <p>หากเปิดระบบจาก LINE กรุณาเปิดด้วยเบราว์เซอร์เริ่มต้นก่อน แล้วจึงตรวจสอบผลการเรียน</p>
+          </div>
+
+          <div class="guide-step">
+            <div class="step-no">1</div>
+            <div class="step-copy">
+              <h2>กดลิงก์ระบบตรวจสอบผลการเรียน</h2>
+              <p>กดลิงก์ที่โรงเรียนส่งให้ เพื่อเปิดหน้าระบบตรวจสอบผลการเรียน</p>
+            </div>
+            <img src="android-step-1.jpg" alt="ขั้นตอนที่ 1 กดลิงก์ระบบตรวจสอบผลการเรียน" loading="lazy">
+          </div>
+
+          <div class="guide-step">
+            <div class="step-no">2</div>
+            <div class="step-copy">
+              <h2>กดเมนูจุดสามจุด</h2>
+              <p>เมื่อหน้าเว็บเปิดอยู่ภายใน LINE ให้กดปุ่ม ⋮ ที่มุมขวาล่าง</p>
+            </div>
+            <img src="android-step-2.jpg" alt="ขั้นตอนที่ 2 กดเมนูจุดสามจุดมุมขวาล่าง" loading="lazy">
+          </div>
+
+          <div class="guide-step">
+            <div class="step-no">3</div>
+            <div class="step-copy">
+              <h2>เลือก “เปิดด้วยเบราว์เซอร์เริ่มต้น”</h2>
+              <p>ระบบจะเปิดหน้าเว็บออกจากเบราว์เซอร์ภายใน LINE ไปยัง Chrome หรือเบราว์เซอร์หลักของโทรศัพท์</p>
+            </div>
+            <img src="android-step-3.jpg" alt="ขั้นตอนที่ 3 เลือกเปิดด้วยเบราว์เซอร์เริ่มต้น" loading="lazy">
+          </div>
+
+          <div class="guide-step">
+            <div class="step-no">4</div>
+            <div class="step-copy">
+              <h2>ตรวจสอบผลการเรียน</h2>
+              <p>เมื่อเปิดในเบราว์เซอร์หลักแล้ว ให้กรอกเลขบัตรประชาชน 13 หลัก และกด “ตรวจสอบผลการเรียน”</p>
+            </div>
+            <img src="android-step-4.jpg" alt="ขั้นตอนที่ 4 กรอกเลขบัตรและตรวจสอบผลการเรียน" loading="lazy">
+          </div>
+
+          <button class="close-guide" id="closeGuide" type="button">ปิดวิธีใช้งาน</button>
+        </div>
+      </section>
+
       <aside class="privacy-note">
         <span class="lock" aria-hidden="true">🔒</span>
         <p><strong>เว็บไซต์นี้ไม่จัดเก็บเลขประจำตัวประชาชนของนักเรียน</strong><br>
         เมื่อกดตรวจสอบ ระบบจะส่งข้อมูลไปยังระบบ School MIS สพฐ. เพื่อแสดงผลการเรียน<br>
-        <span class="android-tip">บน Android ระบบจะเปิดผลการเรียนแยกจากหน้านี้ หากเปิดจากแอปอื่น แนะนำให้เลือก “เปิดใน Chrome”</span></p>
+        <span class="android-tip">หากใช้ Android และเปิดจาก LINE ให้ดู “วิธีเปิดสำหรับ Android” ด้านบน</span></p>
       </aside>
 
       <footer>© โรงเรียนบ้านน้ำเย็น · ระบบตรวจสอบผลการเรียนออนไลน์</footer>
